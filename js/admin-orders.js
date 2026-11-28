@@ -11,7 +11,7 @@ let openForm = null; // { num, type: "accept" | "reject", text, note }
 
 const newOrdersCount = () => state.adminOrders.filter((o) => o.status === "new").length;
 const rejectionText = (num) =>
-  `Здравствуйте! К сожалению, товара из заказа №${num} сейчас нет в наличии. Приносим извинения. Будем рады видеть вас снова в ТЕМП.`;
+  `Здравствуйте! К сожалению, товара из заказа №${num} сейчас нет в наличии. Приносим извинения. Будем рады видеть вас снова в SPORT.`;
 
 export async function loadAdminOrders() {
   try {

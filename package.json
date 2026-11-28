@@ -1,8 +1,8 @@
 {
-  "name": "temp-men-shop",
+  "name": "sport-shop",
   "version": "1.0.0",
   "private": true,
-  "description": "ТЕМП MEN — Telegram Mini App с управлением товарами",
+  "description": "SPORT — Telegram Mini App с управлением товарами",
   "main": "server.js",
   "scripts": { "start": "node launcher.js", "server": "node server.js" },
   "engines": { "node": ">=18" }
