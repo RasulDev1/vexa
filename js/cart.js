@@ -366,10 +366,10 @@ async function showInstagramOffer(box, afterOrder = false) {
     return;
   }
   box.innerHTML = `<p class="ig-offer-title">${afterOrder ? "Получайте статус заказа в Instagram" : "Статус заказов — в директ Instagram"}</p>
-    <ol class="ig-offer-steps"><li>Нажмите «Открыть директ VEXA».</li><li>В чате нажмите «📦 Мои заказы».</li></ol>
+    <ol class="ig-offer-steps"><li>Нажмите «Открыть директ SPORT».</li><li>В чате нажмите «📦 Мои заказы».</li></ol>
     <p class="ig-offer-text">Бот пришлёт заказ, а дальше — реквизиты, оплату и доставку.</p>
-    <a class="primary ig-offer-go" href="${url}" target="_blank" rel="noopener" data-ig-offer data-ig-phone="${escapeHtml(phone)}">Открыть директ VEXA</a>
-    ${phone ? `<p class="ig-offer-text ig-offer-code">Бот не прислал заказ? Отправьте в директ VEXA номер телефона из заказа.</p>
+    <a class="primary ig-offer-go" href="${url}" target="_blank" rel="noopener" data-ig-offer data-ig-phone="${escapeHtml(phone)}">Открыть директ SPORT</a>
+    ${phone ? `<p class="ig-offer-text ig-offer-code">Бот не прислал заказ? Отправьте в директ SPORT номер телефона из заказа.</p>
     <button class="ghost ig-offer-copy" data-ig-copy="${escapeHtml(phone)}">📋 Скопировать номер</button>` : ""}`;
   box.hidden = false;
 }
@@ -402,7 +402,7 @@ function igOfferClick(e) {
   // приложение не открылось (страница так и осталась на экране) — подсказываем отправить код вручную
   setTimeout(() => {
     if (document.hidden || go.parentElement.querySelector(".ig-offer-manual")) return;
-    go.insertAdjacentHTML("afterend", `<p class="ig-offer-text ig-offer-manual">Директ не открылся? Закройте сайт, чтобы вернуться в Instagram, зайдите в директ VEXA и вставьте номер телефона — он уже скопирован. Бот пришлёт заказ.</p>`);
+    go.insertAdjacentHTML("afterend", `<p class="ig-offer-text ig-offer-manual">Директ не открылся? Закройте сайт, чтобы вернуться в Instagram, зайдите в директ SPORT и вставьте номер телефона — он уже скопирован. Бот пришлёт заказ.</p>`);
   }, 2500);
 }
 
